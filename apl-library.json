@@ -1,0 +1,20 @@
+{
+  "name": "runtime_builder",
+  "package": "runtime_builder",
+  "version": "1.0.0",
+  "title": "مكتبة runtime_builder — مكتبة runtime_builder للغة APL للغة APL",
+  "description": "مكتبة runtime_builder للغة APL. كلمات عربية للغة APL تلف حزمة runtime_builder.",
+  "entry": "runtime_builder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "runtime_builder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "runtime_builder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-runtime_builder"
+}
