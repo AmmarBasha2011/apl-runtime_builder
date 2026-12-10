@@ -3,7 +3,7 @@
  "package": "runtime_builder",
  "version": "1.0.0",
  "title": "مكتبة runtime_builder للغة APL",
- "description": "مكتبة runtime_builder للغة APL. كلمات عربية للغة APL تلف حزمة runtime_builder.",
+ "description": "بناء الحزم تلقائيًا في وضع التطوير بأسماء عربية: التغليف والتحميل.",
  "entry": "runtime_builder_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
